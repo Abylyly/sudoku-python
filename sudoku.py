@@ -190,8 +190,8 @@ def suggest_random_blank(board):
 def print_authors():
     # Shows the names and registration numbers of the authors
     print("Authors:")
-    print("Abryl Zoe Millán Hernández - A01829413")
-    print("Elisa Mercandetti Hernández - A01664978")
+    print("Abryl Zoe Millán Hernández")
+    print("Elisa Mercandetti Hernández")
 
 def main():
     try:
